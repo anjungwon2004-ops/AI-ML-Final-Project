@@ -1,0 +1,2 @@
+E2_aug: LOVO window acc 0.928±0.016 | macro-F1 0.931±0.015 | per-video acc 0.922±0.012 | worst video 0.52 | train acc 0.999 | 264.2s
+  worst videos: squat/gkuarenas__squat_2 0.52, squat/gkuarenas__squat 0.62, squat/gkuarenas__squat_3 0.71, jumpingjack/TheUnknown550__5 0.85, jumpingjack/TheUnknown550__1 0.93

@@ -1,0 +1,2 @@
+E0_baseline: LOVO window acc 0.903±0.020 | macro-F1 0.883±0.023 | per-video acc 0.913±0.014 | worst video 0.00 | train acc 1.000 | 182.7s
+  worst videos: pushup/LaCodeXman__pushup_final_correct 0.00, squat/Pakhi-Singha__squat 0.58, pushup/Pakhi-Singha__pushup_2 0.93, jumpingjack/TheUnknown550__1 0.93, jumpingjack/TheUnknown550__2 1.00

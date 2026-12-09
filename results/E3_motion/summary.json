@@ -1,0 +1,70 @@
+{
+ "test_acc_mean": 0.9359605911330049,
+ "test_acc_std": 0.006966569272773859,
+ "test_f1_mean": 0.9297655558291216,
+ "test_video_acc_mean": 1.0,
+ "per_seed": [
+  0.9310344827586207,
+  0.9310344827586207,
+  0.9458128078817734
+ ],
+ "confusion": [
+  [
+   113,
+   0,
+   13
+  ],
+  [
+   9,
+   196,
+   14
+  ],
+  [
+   3,
+   0,
+   261
+  ]
+ ],
+ "classes": [
+  "jumpingjack",
+  "pushup",
+  "squat"
+ ],
+ "per_video_acc_per_seed": {
+  "jumpingjack/ahmedlila__3_Count_Jumping_Jacks": [
+   1.0,
+   0.6842105263157895,
+   0.7368421052631579
+  ],
+  "jumpingjack/sebasgc0399__video1": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "jumpingjack/sebasgc0399__video2": [
+   1.0,
+   1.0,
+   0.8571428571428571
+  ],
+  "pushup/Hassibayub__pushup": [
+   0.7796610169491526,
+   0.8983050847457628,
+   0.9322033898305084
+  ],
+  "pushup/montasim__pushup-4": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "squat/PALASHSHETE27__squats": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "squat/johnson1125__SQUAT-20241213-143640_set_1": [
+   0.9787234042553191,
+   0.9574468085106383,
+   1.0
+  ]
+ }
+}

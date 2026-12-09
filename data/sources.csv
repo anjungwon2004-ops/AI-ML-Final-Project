@@ -1,0 +1,26 @@
+split,class,video,source_repo,path_in_repo,max_seconds_used
+train,jumpingjack,TheUnknown550__1,https://github.com/TheUnknown550/MediaPipe-Jumping-Jack-Pi-friendly,data/1.mp4,40
+train,jumpingjack,TheUnknown550__2,https://github.com/TheUnknown550/MediaPipe-Jumping-Jack-Pi-friendly,data/2.mp4,40
+train,jumpingjack,TheUnknown550__3,https://github.com/TheUnknown550/MediaPipe-Jumping-Jack-Pi-friendly,data/3.mp4,40
+train,jumpingjack,TheUnknown550__4,https://github.com/TheUnknown550/MediaPipe-Jumping-Jack-Pi-friendly,data/4.mp4,40
+train,jumpingjack,TheUnknown550__5,https://github.com/TheUnknown550/MediaPipe-Jumping-Jack-Pi-friendly,data/5.mp4,40
+train,jumpingjack,TheUnknown550__6,https://github.com/TheUnknown550/MediaPipe-Jumping-Jack-Pi-friendly,data/6.mp4,40
+train,jumpingjack,TheUnknown550__7,https://github.com/TheUnknown550/MediaPipe-Jumping-Jack-Pi-friendly,data/7.mp4,40
+test,jumpingjack,ahmedlila__3_Count_Jumping_Jacks,https://github.com/ahmedlila/jumping-jacks-counter,tests/3 Count Jumping Jacks.mp4,30
+test,jumpingjack,sebasgc0399__video1,https://github.com/sebasgc0399/PoseTracker-JumpingJacks,data/videos/video1.mp4,30
+test,jumpingjack,sebasgc0399__video2,https://github.com/sebasgc0399/PoseTracker-JumpingJacks,data/videos/video2.mp4,30
+test,pushup,Hassibayub__pushup,https://github.com/Hassibayub/Pushup-Counter-by-Mediapipe,vid/pushup.mp4,30
+train,pushup,LaCodeXman__pushup_final_correct,https://github.com/LaCodeXman/Pushup-form-analysis,pushup_final_correct.mp4,40
+train,pushup,Pakhi-Singha__pushup_1,https://github.com/Pakhi-Singha/Exercise-Assistant,Data/pushup_data/pushup_1.mp4,40
+train,pushup,Pakhi-Singha__pushup_2,https://github.com/Pakhi-Singha/Exercise-Assistant,Data/pushup_data/pushup_2.mp4,40
+train,pushup,Pakhi-Singha__pushup_3,https://github.com/Pakhi-Singha/Exercise-Assistant,Data/pushup_data/pushup_3.mp4,40
+train,pushup,Pakhi-Singha__pushup_4,https://github.com/Pakhi-Singha/Exercise-Assistant,Data/pushup_data/pushup_4.mp4,40
+train,pushup,Pakhi-Singha__pushup_5,https://github.com/Pakhi-Singha/Exercise-Assistant,Data/pushup_data/pushup_5.mp4,40
+test,pushup,montasim__pushup-4,https://github.com/montasim/repstate,public/clips/pushup-4.webm,30
+train,squat,NgoQuocBao1010__squat_demo,https://github.com/NgoQuocBao1010/Exercise-Correction,demo/squat_demo.mp4,40
+test,squat,PALASHSHETE27__squats,https://github.com/PALASHSHETE27/Aarogyam,Backend/Aarogyam_Model/inputs/squats.mp4,30
+train,squat,Pakhi-Singha__squat,https://github.com/Pakhi-Singha/Exercise-Assistant,Data/pushup_data/allex/squat.mp4,40
+train,squat,gkuarenas__squat,https://github.com/gkuarenas/squat-and-deadlift-counter,videos/squat.mp4,40
+train,squat,gkuarenas__squat_2,https://github.com/gkuarenas/squat-and-deadlift-counter,videos/squat_2.mp4,40
+train,squat,gkuarenas__squat_3,https://github.com/gkuarenas/squat-and-deadlift-counter,videos/squat_3.mp4,40
+test,squat,johnson1125__SQUAT-20241213-143640_set_1,https://github.com/johnson1125/workout_posture_monitoring_system,exercise/squat/video/set/SQUAT-20241213-143640_set_1.mp4,30

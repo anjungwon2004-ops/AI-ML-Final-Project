@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+ jumpingjack      0.662     0.730     0.694       126
+      pushup      1.000     0.890     0.942       219
+       squat      0.876     0.913     0.894       264
+
+    accuracy                          0.867       609
+   macro avg      0.846     0.844     0.844       609
+weighted avg      0.876     0.867     0.870       609

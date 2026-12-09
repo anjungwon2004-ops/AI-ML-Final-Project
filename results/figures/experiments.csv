@@ -1,0 +1,11 @@
+exp,model,feat,aug,rot,seq,balance,lovo_window_acc,sd,macro_f1,video_acc,video_sd,worst_video,train_acc
+E0_baseline,mlp,raw,False,,30,False,0.903,0.02,0.883,0.913,0.014,0.0,1.0
+E1_norm,mlp,norm,False,,30,False,0.967,0.012,0.967,0.973,0.009,0.59,1.0
+E1b_norm_rot,mlp,norm_rot,False,,30,False,0.95,0.014,0.952,0.938,0.011,0.67,1.0
+E2_aug,mlp,norm,True,40,30,False,0.928,0.016,0.931,0.922,0.012,0.52,0.999
+E3_motion,mlp,norm_vel_ang,True,40,30,False,0.955,0.002,0.957,0.962,0.005,0.76,0.999
+E4_cnn,cnn,norm_vel_ang,True,40,30,False,0.942,0.005,0.944,0.963,0.014,0.59,0.998
+E4b_cnn_noaug,cnn,norm_vel_ang,False,,30,False,0.925,0.033,0.914,0.938,0.028,0.39,0.999
+E5_win60,cnn,norm_vel_ang,True,40,60,False,0.917,0.01,0.919,0.949,0.011,0.56,0.998
+E6_balance,cnn,norm_vel_ang,True,40,30,True,0.944,0.003,0.947,0.971,0.005,0.59,0.997
+E7_rot15,cnn,norm_vel_ang,True,15.0,30,False,0.922,0.016,0.923,0.947,0.011,0.58,0.998
